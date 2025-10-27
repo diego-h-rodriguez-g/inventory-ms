@@ -1,5 +1,4 @@
-[docker-compose.yaml](..%2Fproducts-ms%2Fproducts-ms%2Fdocker-compose.yaml)
-[Dockerfile](..%2Fproducts-ms%2Fproducts-ms%2FDockerfile)# Products Microservice - Linktic
+# Products Microservice - Linktic
 
 Microservicio encargado de la gestión de inventario dentro **Linktic**.  
 Desarrollado con **Java 21**, **Spring Boot 3**, **PostgreSQL**, **Docker** y siguiendo la **especificación JSON:API**.
