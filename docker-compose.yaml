@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  inventory-ms:
+    build:
+      context: .
+    container_name: inventory-ms
+    ports:
+      - "8081:8081"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres-products:5432/linktic_productos
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: admin
+      PRODUCT_MS_URL: http://products-ms:8080/linktic_products/api/v1/products
+    networks:
+      - products-ms_products-network
+
+networks:
+  products-ms_products-network:
+    external: true
+
